@@ -1,0 +1,19 @@
+/*
+  Tailwind CSS v4 — one import line pulls in every utility class.
+  No tailwind.config.js or postcss.config.js needed with v4.
+
+  How utilities work:
+    <button class="bg-blue-600 px-4 py-2 rounded text-white hover:bg-blue-700">
+  Each space-separated word is a pre-built CSS rule.
+*/
+@import "tailwindcss";
+
+/* A few small base styles that aren't easily expressed as utilities. */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: #f9fafb;   /* gray-50 */
+  color: #111827;              /* gray-900 */
+}
